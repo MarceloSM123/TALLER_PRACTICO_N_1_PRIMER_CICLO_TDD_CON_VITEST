@@ -1,6 +1,6 @@
 export function calcularEnvio(montoCompra: number): number {
  if(montoCompra < 0) {  
-    throw new Error ('ERROR');
+    throw new Error ('ERROR: ingrese un monto de compra válido');
  }
  
     if (montoCompra >= 50 && montoCompra <= 100) {
