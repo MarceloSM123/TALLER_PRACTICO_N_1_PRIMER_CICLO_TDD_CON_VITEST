@@ -1,6 +1,6 @@
 export function calcularEnvio(montoCompra: number): number {
-  if (montoCompra >= 50) {
-    return 0;
+  if (montoCompra >= 50 && montoCompra <= 100) {
+    return 3;
   } else {
     return 5; 
   }
