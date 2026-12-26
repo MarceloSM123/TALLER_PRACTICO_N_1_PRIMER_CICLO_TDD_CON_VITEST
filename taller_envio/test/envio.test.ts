@@ -13,4 +13,7 @@ describe('calcularEnvio', () => {
    it('debe cobrar $0 para una compra de $150', () => {
     expect(calcularEnvio(150)).toBe(0);
   });
+  it('debe lanzar un error para una compra de -$20', () => {
+    expect(() => calcularEnvio(-20)).toThrow('ERROR');
+  });
 });
